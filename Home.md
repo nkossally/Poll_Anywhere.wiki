@@ -8,12 +8,12 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 ### polls
-* 1. GET /api/polls - returns polls
-* 1. GET /api/polls/:id - returns single poll
-* 1. POST /api/poll - creates a poll
-* 1. PATCH /api/polls/:id - edit a poll
-* 1. DELETE /api/polls/:id - remove a chirp
+* GET /api/polls - returns polls
+* GET /api/polls/:id - returns single poll
+* POST /api/poll - creates a poll
+* PATCH /api/polls/:id - edit a poll
+* DELETE /api/polls/:id - remove a chirp
 ### polls
-* 1. POST /api/group - creates a group
-* 1. PATCH /api/groups/:id - edit a group
-* 1. DELETE /api/groups/:id - remove a group
+* POST /api/group - creates a group
+* PATCH /api/groups/:id - edit a group
+* DELETE /api/groups/:id - remove a group
