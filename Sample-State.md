@@ -1,9 +1,6 @@
 {
-
   entities: {
-
     polls: {
-
       1: {
         id: 1,
         body: "What is your favorite color?",
