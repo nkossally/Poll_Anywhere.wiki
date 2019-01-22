@@ -47,4 +47,8 @@
 | id      | integer | not null, primary key |
 | poll_id      | string      | foreign key   |
 | body | string      | not null   |
+| screen_name | string      | not null   |
+| received_at | date      | not null   |
+
+
 * poll_id references polls
