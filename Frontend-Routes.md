@@ -22,7 +22,7 @@ The following routes, defined in App, will render components between NavBar and 
 * * PollIndexItem
 * /my/polls/new
 * * PollForm
-* /my/polls/pollType/:pollId
+* /my/polls/:groupId/:pollId
 * * PollShow
-* /my/polls/pollType/:pollId/edit
+* /my/polls/:groupId/:pollId/edit
 * * PollForm
