@@ -34,14 +34,20 @@
 * previous_id references questions
 * next_id references questions
 * index on group_id
-## answers
+## choices
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
-| poll_id      | string      |    |
-| user_id | string      |    not null, indexed, unique|
-| body | string      |    not null, indexed, unique|
-
-choice_id references choices
-index on choice_id
-index on cookie_session_token, unique: true
+| poll_id      | string      |   not null, indexed, unique |
+| body | string      |    not null|
+| password_digest | string      |    	not null |
+| session_token | string      |    not null |
+| first_name | string      |    not null |
+| last_name | string      |    not null |
+## responses
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| poll_id      | string      | foreign key   |
+| body | string      | not null   |
+* poll_id references polls
