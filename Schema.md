@@ -40,10 +40,7 @@
 | id      | integer | not null, primary key |
 | poll_id      | string      |   not null, indexed, unique |
 | body | string      |    not null|
-| password_digest | string      |    	not null |
-| session_token | string      |    not null |
-| first_name | string      |    not null |
-| last_name | string      |    not null |
+* poll_id references polls
 ## responses
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
