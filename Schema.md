@@ -28,11 +28,7 @@
 | type | string      |    not null|
 | active | Boolean      |    	not null |
 | group_id | integer      |    foreign key |
-| next_id | integer      |    not null |
-| previous_id | integer      |    not null |
 * group_id references groups
-* previous_id references questions
-* next_id references questions
 * index on group_id
 ## choices
 | column name        | data type           | details  |
