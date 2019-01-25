@@ -27,7 +27,7 @@
 | body      | string      |   not null|
 | type | string      |    not null|
 | active | Boolean      |    	not null |
-| group_id | integer      |    not null, indexed, foreign key |
+| group_id | integer      |    foreign key |
 | next_id | integer      |    not null |
 | previous_id | integer      |    not null |
 * group_id references groups
