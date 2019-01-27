@@ -13,16 +13,16 @@ The following routes, defined in App, will render components between NavBar and 
 * * SessionForm
 * /signup
 * * SessionForm
-* /my/polls
+* /username/polls
 * * PollIndex
 * * PollIndexItem
-* /:userId
+* /username
 * * ProfileComponent
 * * PollIndex
 * * PollIndexItem
-* /my/polls/new
+* /username/polls/new
 * * PollForm
-* /my/polls/:groupId/:pollId
+* /username/polls/:pollId
 * * PollShow
-* /my/polls/:groupId/:pollId/edit
+* /username/polls/:pollId/edit
 * * PollForm
