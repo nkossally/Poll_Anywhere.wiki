@@ -18,18 +18,51 @@
         active: true
       },
     },
-    users: {
-      47: {
-        id: 47,
-        username: "ProfRichards",
-        first_name: Andrew,
-        last_name: Richards,
-        poll_ids: [1, 2],
-        group_ids: [5],
-        answered_polls: [5, 6, 7],
-        answered_groups: [],
+    choices: {
+      1: {
+        id: 1,
+        body: "Blue",
+        poll_id: 1,
+        }
+      2: {
+        id: 1,
+        body: "Pink",
+        poll_id: 1,
       },
-    }
+    },
+    choices: {
+      1: {
+        id: 1,
+        body: "Blue",
+        poll_id: 1,
+        }
+      2: {
+        id: 1,
+        body: "Pink",
+        poll_id: 1,
+      },
+    },
+    choices: {
+      1: {
+        id: 1,
+        body: "Blue",
+        poll_id: 1,
+        }
+      2: {
+        id: 2,
+        body: "Pink",
+        poll_id: 1,
+      },
+    },
+    responses: {
+      3: {
+        id: 3,
+        poll_id: 1,
+        choice_id: 2,
+        body: null,
+        screen_name: Teena Marie,
+      },
+    },
     groups: {
       5: {
         id: 5,
