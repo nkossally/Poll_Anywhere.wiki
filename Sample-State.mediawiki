@@ -42,18 +42,6 @@
         poll_id: 1,
       },
     },
-    choices: {
-      1: {
-        id: 1,
-        body: "Blue",
-        poll_id: 1,
-        }
-      2: {
-        id: 2,
-        body: "Pink",
-        poll_id: 1,
-      },
-    },
     responses: {
       3: {
         id: 3,
