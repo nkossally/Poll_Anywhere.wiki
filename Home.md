@@ -2,4 +2,4 @@
 [Frontend Routes](https://github.com/nkossally/Poll_Anywhere/wiki/Frontend-Routes)
 [MVP List](https://github.com/nkossally/Poll_Anywhere/wiki/MVP-List)
 [Sample State](https://github.com/nkossally/Poll_Anywhere/wiki/Sample-State)
-[Sites Using React](https://github.com/facebook/react/wiki/Sites-Using-React)
+[README](https://github.com/nkossally/Poll_Anywhere/blob/master/README.md)
